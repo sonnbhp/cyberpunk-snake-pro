@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberpunk Snake - Neon Survival</title>
+    <meta name="description" content="Một trò chơi Snake phong cách Cyberpunk với hiệu ứng Neon rực rỡ và đồ họa cao cấp.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1 id="game-title">CYBER SNAKE</h1>
+            <div class="score-board">
+                <div class="score-item">
+                    <span class="label">SCORE:</span>
+                    <span id="current-score" class="value">000</span>
+                </div>
+                <div class="score-item">
+                    <span class="label">HIGH:</span>
+                    <span id="high-score" class="value">000</span>
+                </div>
+            </div>
+        </header>
+
+        <main id="game-board-wrapper">
+            <canvas id="game-canvas"></canvas>
+            
+            <!-- Start Screen -->
+            <div id="start-screen" class="overlay active">
+                <div class="overlay-content glass">
+                    <h2>READY?</h2>
+                    <p>Sử dụng các phím mũi tên hoặc WASD để điều khiển</p>
+                    <button id="start-btn" class="cyber-btn">START SESSION</button>
+                </div>
+            </div>
+
+            <!-- Game Over Screen -->
+            <div id="game-over-screen" class="overlay">
+                <div class="overlay-content glass">
+                    <h2 class="critical">CRITICAL ERROR</h2>
+                    <p>Hệ thống đã bị sập.</p>
+                    <div class="final-stats">
+                        <p>SCORE: <span id="final-score">0</span></p>
+                    </div>
+                    <button id="restart-btn" class="cyber-btn">REBOOT SYSTEM</button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p class="status-text">> SYSTEM STATUS: <span class="online">ONLINE</span></p>
+        </footer>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>

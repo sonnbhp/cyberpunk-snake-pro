@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+*.log
+.env
+.claude/skills/agents/A-manager/logs/*.md
+
+# Large training assets
+*.mp4
+*.pptx
+*.pdf
+gh.zip
+gh_2.92.0_macOS_arm64/
